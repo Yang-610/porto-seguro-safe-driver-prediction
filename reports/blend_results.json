@@ -1,0 +1,50 @@
+{
+  "weights": {
+    "cat": 0.16000000000000003,
+    "lgbm_tuned": 0.6400000000000001,
+    "xgb": 0.2
+  },
+  "oof_gini": 0.2891570769650771,
+  "single_model_gini": {
+    "cat": 0.28340726464373533,
+    "lgbm": 0.28703497117110444,
+    "lgbm_tuned": 0.28836846080511624,
+    "lr": 0.2667929241941185,
+    "xgb": 0.2860118315766893
+  },
+  "history": [
+    {
+      "step": 1,
+      "added": "lgbm_tuned",
+      "weight": 1.0,
+      "gini": 0.28836846080511624
+    },
+    {
+      "step": 2,
+      "added": "cat",
+      "weight": 0.2,
+      "gini": 0.2889042218441993,
+      "gain": 0.0005357610390830381
+    },
+    {
+      "step": 3,
+      "added": "xgb",
+      "weight": 0.2,
+      "gini": 0.2891570769650771,
+      "gain": 0.00025285512087780404
+    }
+  ],
+  "models_used": [
+    "cat",
+    "lgbm_tuned",
+    "xgb"
+  ],
+  "models_available": [
+    "cat",
+    "lgbm",
+    "lgbm_tuned",
+    "lr",
+    "xgb"
+  ],
+  "min_gain": 5e-05
+}

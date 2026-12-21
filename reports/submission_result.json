@@ -1,0 +1,25 @@
+{
+  "submissions": [
+    {
+      "ref": 56524258,
+      "totalBytes": 25574068,
+      "date": "2026-09-24T14:50:00.397Z",
+      "description": "16-model blend (LGBM tuned 6-seed + CatBoost tuned + XGBoost + OHE-LGBM + MLP/TE); weighted-greedy rank blend, nested OOF gini 0.2900",
+      "errorDescription": "",
+      "fileName": "submission_stacked.csv",
+      "publicScore": "0.28417",
+      "privateScore": "0.29007",
+      "status": "COMPLETE",
+      "submittedBy": "yuchenyang0123",
+      "submittedByRef": "yuchenyang0123",
+      "teamName": "Yuchen Yang 0123",
+      "url": "/submissions/56524258/56524258.raw"
+    }
+  ],
+  "public_score": 0.28417,
+  "private_score": 0.29007,
+  "ref": 56524258,
+  "file": "submission_stacked.csv",
+  "date": "2026-09-24T14:50:00.397Z",
+  "submitted_by": "yuchenyang0123"
+}

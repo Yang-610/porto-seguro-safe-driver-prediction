@@ -1,0 +1,87 @@
+{
+  "models": {
+    "cat": {
+      "oof_gini": 0.28340726480448253,
+      "fold_gini": [
+        0.2917923057750602,
+        0.2851683161132903,
+        0.2821907359635427,
+        0.28768618956848746,
+        0.2711691053160836
+      ],
+      "mean_best_iteration": 381.2,
+      "params": {
+        "iterations": 1500,
+        "learning_rate": 0.08,
+        "depth": 6,
+        "l2_leaf_reg": 3.0,
+        "max_ctr_complexity": 1,
+        "border_count": 64,
+        "one_hot_max_size": 2,
+        "loss_function": "Logloss",
+        "eval_metric": "AUC",
+        "random_seed": 42,
+        "od_type": "Iter",
+        "od_wait": 100,
+        "thread_count": -1,
+        "verbose": 0,
+        "allow_writing_files": false
+      },
+      "categorical_features": [
+        "ps_ind_02_cat",
+        "ps_ind_04_cat",
+        "ps_ind_05_cat",
+        "ps_car_01_cat",
+        "ps_car_02_cat",
+        "ps_car_03_cat",
+        "ps_car_04_cat",
+        "ps_car_05_cat",
+        "ps_car_06_cat",
+        "ps_car_07_cat",
+        "ps_car_08_cat",
+        "ps_car_09_cat",
+        "ps_car_10_cat",
+        "ps_car_11_cat",
+        "ps_car_11"
+      ]
+    },
+    "xgb": {
+      "oof_gini": 0.28601183117482143,
+      "fold_gini": [
+        0.2949634307896112,
+        0.2858610377238482,
+        0.2869773059831078,
+        0.2874971666708155,
+        0.27500157490616894
+      ],
+      "mean_best_iteration": 376.0,
+      "params": {
+        "objective": "binary:logistic",
+        "eval_metric": "auc",
+        "tree_method": "hist",
+        "max_depth": 6,
+        "eta": 0.03,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 20,
+        "reg_lambda": 1.0,
+        "nthread": -1,
+        "seed": 42
+      },
+      "top_features": [
+        "ps_ind_17_bin",
+        "ps_car_07_cat",
+        "ps_ind_05_cat",
+        "ps_ind_06_bin",
+        "ps_car_13",
+        "ps_ind_07_bin",
+        "ps_car_03_cat",
+        "ps_ind_16_bin",
+        "ps_ind_09_bin",
+        "ps_ind_03"
+      ]
+    }
+  },
+  "folds": 5,
+  "seed": 42
+}

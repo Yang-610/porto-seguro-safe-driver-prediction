@@ -1,0 +1,40 @@
+{
+  "model": "mlp",
+  "oof_gini": 0.2743898877494646,
+  "fold_gini": [
+    0.2864197912570161,
+    0.26868111863609845,
+    0.277000611544596,
+    0.27240589566187223,
+    0.27005797794561515
+  ],
+  "best_epochs": [
+    11,
+    12,
+    9,
+    9,
+    12
+  ],
+  "n_features": 315,
+  "hidden": [
+    256,
+    128
+  ],
+  "dropout": 0.3,
+  "lr": 0.0005,
+  "weight_decay": 0.0001,
+  "batch_size": 8192,
+  "rank_gauss": true,
+  "blocks": [
+    "raw",
+    "na_indicator",
+    "interaction",
+    "count",
+    "count_exact",
+    "ohe_lowcard",
+    "ohe_highcard",
+    "ohe_pattern",
+    "ohe_pattern_pair"
+  ],
+  "test_ids_match_template": true
+}

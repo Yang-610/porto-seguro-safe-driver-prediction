@@ -1,0 +1,94 @@
+{
+  "models": {
+    "xgb": {
+      "oof_gini": 0.28696994203302784,
+      "fold_gini": [
+        0.2943160958984148,
+        0.2850813963966323,
+        0.28995875269404703,
+        0.2911864304593599,
+        0.27508314673745105
+      ],
+      "mean_best_iteration": 1094.4,
+      "params": {
+        "objective": "binary:logistic",
+        "eval_metric": "auc",
+        "tree_method": "hist",
+        "max_depth": 4,
+        "eta": 0.025209121438790758,
+        "subsample": 0.6090848292535441,
+        "colsample_bytree": 0.35402871646538503,
+        "min_child_weight": 43.52925026990359,
+        "reg_lambda": 4.194927552393876,
+        "nthread": -1,
+        "seed": 42,
+        "reg_alpha": 0.030465992939497415,
+        "gamma": 1.002089550206727
+      },
+      "top_features": [
+        "ps_ind_17_bin",
+        "ps_ind_06_bin",
+        "ps_ind_05_cat",
+        "ps_car_07_cat",
+        "ps_ind_07_bin",
+        "ps_ind_16_bin",
+        "ps_car_13",
+        "ps_car_03_cat",
+        "ps_ind_03",
+        "ps_car_04_cat"
+      ]
+    },
+    "cat": {
+      "oof_gini": 0.2848337074478593,
+      "fold_gini": [
+        0.2912475124404901,
+        0.2866569820233471,
+        0.2857134600134372,
+        0.2886444968408315,
+        0.272236716190126
+      ],
+      "mean_best_iteration": 552.6,
+      "params": {
+        "iterations": 2500,
+        "learning_rate": 0.06044608958669725,
+        "depth": 7,
+        "l2_leaf_reg": 16.95698523797193,
+        "max_ctr_complexity": 1,
+        "border_count": 128,
+        "one_hot_max_size": 2,
+        "loss_function": "Logloss",
+        "eval_metric": "AUC",
+        "random_seed": 42,
+        "od_type": "Iter",
+        "od_wait": 100,
+        "bootstrap_type": "Bernoulli",
+        "boosting_type": "Plain",
+        "thread_count": -1,
+        "verbose": 0,
+        "allow_writing_files": false,
+        "random_strength": 2.329541780440143,
+        "subsample": 0.7549913516120698,
+        "rsm": 0.644164051965122
+      },
+      "categorical_features": [
+        "ps_ind_02_cat",
+        "ps_ind_04_cat",
+        "ps_ind_05_cat",
+        "ps_car_01_cat",
+        "ps_car_02_cat",
+        "ps_car_03_cat",
+        "ps_car_04_cat",
+        "ps_car_05_cat",
+        "ps_car_06_cat",
+        "ps_car_07_cat",
+        "ps_car_08_cat",
+        "ps_car_09_cat",
+        "ps_car_10_cat",
+        "ps_car_11_cat",
+        "ps_car_11"
+      ]
+    }
+  },
+  "folds": 5,
+  "seed": 42
+}
